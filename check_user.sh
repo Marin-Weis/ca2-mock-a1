@@ -2,7 +2,7 @@
 
 if [ $# -eq 1 ]
 then
-echo "Hello $1"
+echo "Welcome $1"
 else
 echo Usage: need username
 fi
